@@ -360,7 +360,7 @@ button { color: inherit; }
 .photo-orbit { display: none; }
 .photo-caption {
   min-height: 58px;
-  padding: 0 18px;
+  padding: 0 110px;
   display: flex;
   align-items: center;
   justify-content: space-between;

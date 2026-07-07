@@ -1,5 +1,5 @@
 const roles = [
-  'Junior .NET Backend Developer',
+  '.NET Backend Developer',
   'ASP.NET Core API Builder',
   'SQL Server & EF Core Learner',
   'Business-Focused Developer'
